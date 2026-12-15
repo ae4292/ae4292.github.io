@@ -69,14 +69,21 @@
   letter-spacing: 0.01em;
 }
 
-/* Abstract embedding-style scatter background (static SVG, no JavaScript).
-   Decorative: generated dots in the site's navy, with a few red "jump" points linked
-   to their nearest neighbours. Not real data. */
+/* Abstract market-chart background (static SVG, no JavaScript).
+   Decorative: generated candlesticks, moving average, price paths and volume bars
+   in the site's navy and red. Not real data. */
 body {
   background:
     radial-gradient(ellipse 55% 80% at 50% 45%, rgba(255, 255, 255, 0.95) 55%, rgba(255, 255, 255, 0.12) 100%),
-    url("{{ site.baseurl }}/images/embedding-bg.svg") center / cover fixed no-repeat;
+    url("{{ site.baseurl }}/images/market-bg.svg") center / cover fixed no-repeat;
   background-color: #fff;
+  /* Contain the floated footer and fill the viewport so the background reaches the bottom. */
+  display: flow-root;
+  min-height: 100vh;
+  box-sizing: border-box;
+  /* The theme's main.min.js sets an inline margin-bottom equal to the footer height
+     for an old absolute-footer layout; the footer is in normal flow here. */
+  margin-bottom: 0 !important;
 }
 .page__footer { background: transparent; }
 
