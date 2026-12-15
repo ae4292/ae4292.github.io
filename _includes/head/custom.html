@@ -39,7 +39,7 @@
 .profile-hero__info { flex: 1; padding-top: 0.25rem; }
 .profile-hero__name {
   font-size: 2.1rem;
-  font-weight: 400;
+  font-weight: 500;
   color: var(--global-base-color);
   margin: 0 0 0.4rem;
   line-height: 1.1;
@@ -70,21 +70,38 @@
 }
 
 /* Decorative background (static SVG, no JavaScript): soft blurred navy wash with a hint of blush,
-   and a sparse series of slim candles. Generated, not real data. */
-body {
+   and a sparse series of slim candles. Generated, not real data.
+   Drawn on a fixed layer behind the page rather than with background-attachment: fixed,
+   which iOS Safari ignores and which repaints on every scroll frame. */
+html { background-color: #fff; }
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background:
     radial-gradient(ellipse 55% 80% at 50% 45%, rgba(255, 255, 255, 0.95) 55%, rgba(255, 255, 255, 0.12) 100%),
-    url("{{ site.baseurl }}/images/market-bg.svg") center / cover fixed no-repeat;
-  background-color: #fff;
-  /* Contain the floated footer and fill the viewport so the background reaches the bottom. */
-  display: flow-root;
+    url("{{ site.baseurl }}/images/market-bg.svg") center / cover no-repeat;
+}
+body {
+  background: transparent;
+  /* Column layout: content grows so the footer sits at the bottom of short pages. */
+  display: flex;
+  flex-direction: column;
   min-height: 100vh;
+  min-height: 100svh;
   box-sizing: border-box;
   /* The theme's main.min.js sets an inline margin-bottom equal to the footer height
      for an old absolute-footer layout; the footer is in normal flow here. */
   margin-bottom: 0 !important;
 }
-.page__footer { background: transparent; }
+#main {
+  flex: 1 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+.page__footer { background: transparent; flex-shrink: 0; }
 
 /* Draft status stays secondary to the paper title. */
 .paper-status {
@@ -100,6 +117,9 @@ body {
   -webkit-backdrop-filter: blur(14px) saturate(140%);
   backdrop-filter: blur(14px) saturate(140%);
   border-bottom-color: rgba(0, 33, 71, 0.08);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .masthead { background: rgba(255, 255, 255, 0.95); }
 }
 
 /* Site name in the top bar matches the name heading. */
@@ -156,7 +176,8 @@ a:focus, button:focus, summary:focus { outline: 2px solid var(--global-base-colo
 
 /* Responsive */
 @media (max-width: 600px) {
-  body { background: #fff; }
+  body::before { display: none; }
+  .masthead { background: rgba(255, 255, 255, 0.92); }
   .profile-hero {
     flex-direction: column;
     align-items: center;

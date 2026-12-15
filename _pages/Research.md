@@ -3,6 +3,8 @@ layout: single
 title: "Research"
 permalink: /Research/
 author_profile: false
+redirect_from:
+  - /resume
 description: "Working papers by Adrian Enders on jump comovement in industry and ownership networks and on machine-learning outlier detection for causal inference."
 ---
 
