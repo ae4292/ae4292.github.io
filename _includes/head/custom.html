@@ -2,10 +2,10 @@
 
 <!-- start custom head snippets -->
 
-<!-- Inter font -->
+<!-- Fonts: Playfair Display (headings, site name) + Source Sans 3 (text, menu) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 
 <!-- favicon: "AE" monogram in LBS navy/red -->
 <link rel="icon" type="image/svg+xml" href="{{ base_path }}/images/favicon.svg"/>
@@ -92,6 +92,13 @@ body {
   color: #555;
   font-style: italic;
   font-size: 0.9rem;
+}
+
+/* Site name in the top bar matches the name heading. */
+.greedy-nav .masthead__menu-item--lg a {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.1em;
 }
 
 /* Section headings use typographic hierarchy without decorative accents. */

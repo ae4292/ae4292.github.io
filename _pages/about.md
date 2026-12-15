@@ -23,7 +23,7 @@ Outside research, I enjoy cycling, cooking, and yoga. I previously rowed for Cal
     <div class="education-item__date">Expected 2032</div>
   </div>
   <div class="education-item">
-    <div class="education-item__main"><strong>Master of Analytics</strong> <span class="education-item__note">(IEOR Merit Scholarship)</span>, UC Berkeley</div>
+    <div class="education-item__main"><strong>Master of Analytics</strong>, UC Berkeley</div>
     <div class="education-item__date">2023–2024</div>
   </div>
   <div class="education-item">
@@ -54,6 +54,5 @@ Outside research, I enjoy cycling, cooking, and yoga. I previously rowed for Cal
   border: 2px solid var(--global-base-color);
 }
 .education-item:first-child::before { background: var(--global-base-color); }
-.education-item__note { color: #666; font-style: italic; }
 .education-item__date { color: #666; font-size: 0.9rem; white-space: nowrap; }
 </style>
