@@ -8,9 +8,9 @@ layout: default
   <section class="hero" aria-labelledby="hero-name">
     <div class="hero__grid">
       <div class="hero__text">
-        <p class="hero__eyebrow"><span class="hero__dot" aria-hidden="true"></span><span>PhD Student in Finance</span><span class="hero__mid" aria-hidden="true">·</span><span>London Business School</span></p>
         <h1 class="hero__name" id="hero-name">{{ site.author.name }}</h1>
-        <p class="hero__lead">I work on financial econometrics and machine learning in finance, with interests in extreme price moves, how shocks spread across firms, and robust causal inference.</p>
+        <p class="hero__role">{{ site.author.bio }}</p>
+        <div class="hero__bio">{{ page.intro | markdownify }}</div>
         <div class="hero__actions">
           <a class="hero__btn hero__btn--primary" href="{{ base_path }}/Research/">View research <span class="hero__arrow" aria-hidden="true">→</span></a>
           <a class="hero__btn hero__btn--ghost" href="{{ base_path }}/files/Adrian_Enders_CV.pdf" target="_blank">CV</a>

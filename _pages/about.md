@@ -7,11 +7,12 @@ description: "Adrian Enders is a PhD student in Finance at London Business Schoo
 redirect_from:
   - /about/
   - /about.html
+# Short bio shown beside the photo at the top of the page (Markdown).
+intro: |
+  I work on financial econometrics and machine learning in finance, with interests in extreme price moves, how shocks spread across firms, and robust causal inference.
+
+  Before my PhD, I was an Economist Apprentice at Amazon, where I worked with Amazon Scholars on forecasting research and evaluated seller policies using causal inference. Outside research, I enjoy cycling, cooking, and yoga, and I rowed for Cal Men's Rowing (national champions in 2022 and 2023).
 ---
-
-Before my PhD, I was an Economist Apprentice at Amazon, where I worked with Amazon Scholars on forecasting research and evaluated seller policies using causal inference.
-
-Outside research, I enjoy cycling, cooking, and yoga. I previously rowed for Cal Men's Rowing (national champions in 2022 and 2023).
 
 ## Education
 
