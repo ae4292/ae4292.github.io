@@ -9,8 +9,6 @@ redirect_from:
   - /about.html
 ---
 
-My research uses econometrics and machine learning to study how extreme price moves cluster across firms, including through industry and ownership networks. My working papers are on the [Research](/Research/) page.
-
 Before my PhD, I was an Economist Apprentice at Amazon, where I worked with Amazon Scholars on forecasting research and evaluated seller policies using causal inference.
 
 Outside research, I enjoy cycling, cooking, and yoga. I previously rowed for Cal Men's Rowing (national champions in 2022 and 2023).

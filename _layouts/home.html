@@ -5,25 +5,29 @@ layout: default
 {% include base_path %}
 
 <div id="main" role="main">
-  <div class="profile-hero">
-    <div class="profile-hero__photo">
-      <img src="{{ base_path }}/images/headshot-square.jpg" width="180" height="180" alt="{{ site.author.name }}">
-    </div>
-    <div class="profile-hero__info">
-      <h1 class="profile-hero__name">{{ site.author.name }}</h1>
-      <p class="profile-hero__role">{{ site.author.bio }}</p>
-      <div class="profile-hero__tags">
-        <span class="tag-chip">Financial econometrics</span>
-        <span class="tag-chip">Machine learning in finance</span>
+  <section class="hero" aria-labelledby="hero-name">
+    <div class="hero__grid">
+      <div class="hero__text">
+        <p class="hero__eyebrow"><span class="hero__dot" aria-hidden="true"></span><span>PhD Student in Finance</span><span class="hero__mid" aria-hidden="true">·</span><span>London Business School</span></p>
+        <h1 class="hero__name" id="hero-name">{{ site.author.name }}</h1>
+        <p class="hero__lead">I work on financial econometrics and machine learning in finance, with interests in extreme price moves, how shocks spread across firms, and robust causal inference.</p>
+        <div class="hero__actions">
+          <a class="hero__btn hero__btn--primary" href="{{ base_path }}/Research/">View research <span class="hero__arrow" aria-hidden="true">→</span></a>
+          <a class="hero__btn hero__btn--ghost" href="{{ base_path }}/files/Adrian_Enders_CV.pdf" target="_blank">CV</a>
+          <span class="hero__sep" aria-hidden="true"></span>
+          {% if site.author.email %}<a class="hero__icon" href="mailto:{{ site.author.email }}" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>{% endif %}
+          {% if site.author.github %}<a class="hero__icon" href="https://github.com/{{ site.author.github }}" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>{% endif %}
+          {% if site.author.linkedin %}<a class="hero__icon" href="https://www.linkedin.com/in/{{ site.author.linkedin }}" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>{% endif %}
+        </div>
       </div>
-      <div class="profile-hero__links">
-        {% if site.author.email %}<a href="mailto:{{ site.author.email }}" class="profile-link"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>{% endif %}
-        <a href="{{ base_path }}/files/Adrian_Enders_CV.pdf" class="profile-link" target="_blank"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> CV</a>
-        {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}" class="profile-link" target="_blank"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>{% endif %}
-        {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" class="profile-link" target="_blank"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>{% endif %}
-      </div>
+      <figure class="hero__media">
+        <picture>
+          <source media="(max-width: 760px)" srcset="{{ base_path }}/images/headshot-avatar.jpg">
+          <img class="hero__photo" src="{{ base_path }}/images/headshot.jpg" width="800" height="860" alt="{{ site.author.name }}">
+        </picture>
+      </figure>
     </div>
-  </div>
+  </section>
 
   <article class="page page--fullwidth">
     <div class="page__inner-wrap">
